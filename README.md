@@ -5,8 +5,7 @@ An end-to-end SQL project that takes messy retail sales data from raw CSV files 
 **Tools:** MySQL, DBeaver
 **Skills:** Data profiling, data cleaning, data validation, ETL, SQL joins and views, window functions, KPI design
 
-> Group project completed for the Business Insights & Analytics program at Humber Polytechnic. **My role:** [e.g. I led the data profiling and cleaning steps and wrote the validation queries.]
-
+> Group project completed for the Business Insights & Analytics program at Humber Polytechnic. 
 ---
 
 ## Business problem
